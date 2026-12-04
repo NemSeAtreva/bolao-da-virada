@@ -111,6 +111,16 @@ b, strong { color: var(--branco); font-weight: 700; }
   border-radius: 12px;
   padding: 12px 14px;
 }
+.passo-img { align-items: flex-start; }
+.passo-img .n { margin-top: 2px; }
+.passo-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--painel-borda);
+}
 .passo .n {
   flex: none;
   font-family: "Big Shoulders Display", Impact, sans-serif;
