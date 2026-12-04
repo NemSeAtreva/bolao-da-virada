@@ -2,7 +2,7 @@
 //  CONFIGURAÇÃO DO BOLÃO — edite aqui sem mexer no resto do site
 // =============================================================
 window.BOLAO_CONFIG = {
-  nome: "Bolão da Virada",
+  nome: "Bolão dos Cuiudo",
 
   // Um link de afiliado por grupo. Troque os "#" pelos links reais.
   grupos: [
