@@ -246,6 +246,8 @@ b, strong { color: var(--branco); font-weight: 700; }
 .grupo.pendente { opacity: 0.45; cursor: not-allowed; }
 .grupo.pendente:hover { border-color: var(--painel-borda); transform: none; }
 .grupo.pendente .g-cta { background: var(--painel-borda); color: var(--cinza); }
+.grupo.esgotado { opacity: 0.4; cursor: not-allowed; pointer-events: none; filter: grayscale(0.6); }
+.grupo.esgotado .g-cta { background: var(--painel-borda); color: var(--branco); }
 
 .voltar { display: block; text-align: center; margin-top: 24px; font-weight: 700; color: var(--texto); }
 .voltar:hover { color: var(--branco); }

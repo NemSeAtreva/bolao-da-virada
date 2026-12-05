@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css?v=16" />
+  <link rel="stylesheet" href="assets/style.css?v=17" />
 </head>
 <body class="sem-barra">
   <main class="pagina">
@@ -46,6 +46,20 @@
         <span class="g-cta">${temLink ? "Participar" : "Em breve"}</span>`;
       lista.appendChild(a);
     });
+
+    // Grupos esgotados: lista em assets/esgotados.json (ex.: { "esgotados": [3] })
+    fetch("assets/esgotados.json", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((d) => (d.esgotados || []).forEach((n) => {
+        const a = lista.children[Number(n) - 1];
+        if (!a) return;
+        a.classList.add("esgotado");
+        a.removeAttribute("href");
+        a.setAttribute("aria-disabled", "true");
+        a.addEventListener("click", (e) => e.preventDefault());
+        a.querySelector(".g-cta").textContent = "Esgotado";
+      }))
+      .catch(() => {});
   </script>
 </body>
 </html>
